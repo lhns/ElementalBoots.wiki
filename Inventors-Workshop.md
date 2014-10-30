@@ -15,15 +15,15 @@ ___
  <tr>
   <td style="text-align:right"><b>10x</b></td>
   <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/df/Wood.png?version=22f914017d07563770b19118c787e008"></img></td>
-  <td>Wooden Table</td>
+  <td>Wood</td>
  </tr>
  <tr>
-  <td style="text-align:right"><b>10x</b></td>
+  <td style="text-align:right"><b>1x</b></td>
   <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/f/f4/Wooden_Table.png?version=9a9b8c354cad3f880fb4ccb726801a12"></img></td>
   <td>Wooden Table</td>
  </tr>
  <tr>
-  <td style="text-align:right"><b>10x</b></td>
+  <td style="text-align:right"><b>1x</b></td>
   <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/1e/Spell_Tome.png?version=a3bb4c64da8094a47436d2d5a8d33662"></img></td>
   <td>Spell Tome</td>
  </tr>
