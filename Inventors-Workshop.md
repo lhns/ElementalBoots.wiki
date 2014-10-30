@@ -7,10 +7,13 @@ ___
 ###Recipe
 ######![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007) Work Bench
 <table>
+ <tr>
   <tr>
-    <td style="text-align:right"><b>1x</b></td>
-    <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/5c/Tinkerer%27s_Workshop-tiles.png?version=b9e29ab3e0a53c8f59666e69ca509ac2"></img> Tinkerer's Workshop</td>
+   <td style="text-align:right"><b>1x</b></td>
+   <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/5c/Tinkerer%27s_Workshop-tiles.png?version=b9e29ab3e0a53c8f59666e69ca509ac2"></img></td>
+   <td>Tinkerer's Workshop</td>
   </tr>
+ </tr>
 </table>
 __10 x ![​](http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/df/Wood.png?version=22f914017d07563770b19118c787e008) Wood__  
 __1 x ![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/f/f4/Wooden_Table.png?version=9a9b8c354cad3f880fb4ccb726801a12) Wooden Table__  
