@@ -1,6 +1,6 @@
 #Inventors Workshop
-###Description
 ![Inventors Workshop](http://www.mediafire.com/convkey/ff88/uvusbnk4b1n5idefg.jpg)  
+###Description
 Combine several accessories with this!​
 ###Recipe
 ######![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007) Work Bench
