@@ -1,6 +1,6 @@
 ###Home
 ###Items
-* **Accessories**  
-Weapons
+* __Accessories__  
+* __Weapons__
 ###Buffs
 ###Tiles
