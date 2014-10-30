@@ -8,7 +8,7 @@ ___
 ######![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007) Work Bench
 <table>
   <tr>
-    <td style="text-align:right">1x</td>
+    <td style="text-align:right"><b>1x</b></td>
     <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/5c/Tinkerer%27s_Workshop-tiles.png?version=b9e29ab3e0a53c8f59666e69ca509ac2"></img> Tinkerer's Workshop</td>
   </tr>
 </table>
