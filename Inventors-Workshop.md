@@ -8,7 +8,7 @@ ___
 ######![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007) Work Bench
 <table>
  <tr>
-  <td style="text-align:right"><b></b></td>
+  <td></td>
   <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007"></img></td>
   <td><b>Work Bench</b></td>
  </tr>
