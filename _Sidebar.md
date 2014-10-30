@@ -1,9 +1,9 @@
-###[Home]()
+###[Home](Home)
 
 ###[Items](Items)
-[* __Accessories__]()  
-* [__Weapons__]()
+* [__Accessories__](Accessories)  
+* [__Weapons__](Weapons)
 
-###[Buffs]()
+###[Buffs](Buffs)
 
-###[Tiles]()
+###[Tiles](Tiles)
