@@ -9,7 +9,7 @@ ___
 <table>
   <tr>
     <td style="text-align:right">1x</td>
-    <td>x <img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/5c/Tinkerer%27s_Workshop-tiles.png?version=b9e29ab3e0a53c8f59666e69ca509ac2"></img> Tinkerer's Workshop</td>
+    <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/5c/Tinkerer%27s_Workshop-tiles.png?version=b9e29ab3e0a53c8f59666e69ca509ac2"></img> Tinkerer's Workshop</td>
   </tr>
 </table>
 __10 x ![​](http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/df/Wood.png?version=22f914017d07563770b19118c787e008) Wood__  
