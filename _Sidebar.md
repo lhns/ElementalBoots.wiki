@@ -1,6 +1,6 @@
 ###[Home]()
 
-###[Items]()
+###[Items](Items)
 * [__Accessories__]()  
 * [__Weapons__]()
 
