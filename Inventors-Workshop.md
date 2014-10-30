@@ -5,7 +5,6 @@ ___
 Combine several accessories with this!​
 ___
 ###Recipe
-######![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007) Work Bench
 <table>
  <tr>
   <td></td>
