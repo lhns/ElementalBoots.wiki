@@ -36,7 +36,7 @@ ___
 <table>
  <tr>
   <td style="text-align:right"><b>1x</b></td>
-  <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/5c/Tinkerer%27s_Workshop-tiles.png?version=b9e29ab3e0a53c8f59666e69ca509ac2"></img></td>
-  <td>Tinkerer's Workshop</td>
+  <td><img src="http://www.mediafire.com/convkey/ff88/uvusbnk4b1n5idefg.jpg"></img></td>
+  <td>Inventor's Workshop</td>
  </tr>
 </table>
