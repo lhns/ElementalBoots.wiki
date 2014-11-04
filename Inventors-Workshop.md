@@ -6,11 +6,19 @@ Combine several accessories with this!​
 ___
 ###Recipe
 <table>
- <tr>
-  <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007"></img></td>
-  <td><b>Work Bench</b></td>
- </tr>
-</table>
+<td>
+</td>
+<td>
+<img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007"></img>
+</td>
+<td>
+<b>Work Bench</b>
+</td>
+<tr>
+  <td style="text-align:right"><b>1x</b></td>
+  <td><img src="http://www.mediafire.com/convkey/ff88/uvusbnk4b1n5idefg.jpg"></img></td>
+  <td>Inventor's Workshop</td>
+<td>
 <table>
  <tr>
   <td style="text-align:right"><b>1x</b></td>
@@ -33,10 +41,6 @@ ___
   <td>Spell Tome</td>
  </tr>
 </table>
-<table>
- <tr>
-  <td style="text-align:right"><b>1x</b></td>
-  <td><img src="http://www.mediafire.com/convkey/ff88/uvusbnk4b1n5idefg.jpg"></img></td>
-  <td><b>Inventor's Workshop</b></td>
- </tr>
+</td>
+</tr>
 </table>
