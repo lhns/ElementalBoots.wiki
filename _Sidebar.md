@@ -9,6 +9,7 @@
     * [__Tornado in a Balloon__](Tornado in a Balloon)
     * [__Black Horseshoe Balloon__](Black Horseshoe Balloon)
     * [__Green Horseshoe Balloon__](Green Horseshoe Balloon)
+    * [__Big Balloon Bundle__](Big Balloon Bundle)
     * [__Illuminant Heart Necklace__](Illuminant Heart Necklace)
     * [__Illuminant Star Necklace__](Illuminant Star Necklace)
     * [__Illuminant Pearls Necklace__](Illuminant Pearls Necklace)
