@@ -2,7 +2,7 @@
 ![Inventors Workshop](http://www.mediafire.com/convkey/ff88/uvusbnk4b1n5idefg.jpg)  
 Combine several accessories with this!​
 ####Recipe
-|![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007)||**Work Bench**|
+||![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png?version=9cae32c5e345ba0e6f3730a6187c2007)|**Work Bench**|
 |---:|---|---|
 |1|![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/17/Tinkerer%27s_Workshop.png?version=244ec300a938ebdc22b3bdddd726f0a0)|Tinkerer's Workshop|
 |10|![​](http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/df/Wood.png?version=22f914017d07563770b19118c787e008)|Wood|
