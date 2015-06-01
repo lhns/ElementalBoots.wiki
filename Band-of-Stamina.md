@@ -2,7 +2,6 @@
 
 ___
 ###Description
-Another double jump item.
 
 ___
 ###Stats
