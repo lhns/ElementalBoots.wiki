@@ -6,6 +6,7 @@ Another double jump item.
 
 ___
 ###Stats
+* double jump
 
 ___
 ###Recipe
