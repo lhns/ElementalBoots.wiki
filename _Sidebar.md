@@ -1,11 +1,11 @@
 ###[Home](Home)
 
 ###[Items](Items)
-* [__Accessories__](Accessories)  
-* [__Weapons__](Weapons)
+* [__Accessories__](Items)  
+* [__Weapons__](Items)
     * todo
-* [__Summoning Tools__](Summoning Tools)
-* [__Materials__](Materials)
+* [__Summoning Tools__](Items)
+* [__Materials__](Items)
 
 ###[Tiles](Tiles)
 * [__Crafting Tables__](Tiles)
