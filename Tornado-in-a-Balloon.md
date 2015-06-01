@@ -2,6 +2,7 @@
 
 ___
 ###Description
+Increases Jump Height and allows to double jump
 
 ___
 ###Stats
