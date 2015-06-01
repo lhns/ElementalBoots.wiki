@@ -3,6 +3,7 @@
 ###[Items](Items)
 * [__Accessories__](Items)
     * [__Extinguisher__](Extinguisher)
+    * [__Magnet__](Magnet)
 * [__Weapons__](Items)
     * [__Slingshot__](Slingshot)
     * [__Extinguisher__](Extinguisher)
