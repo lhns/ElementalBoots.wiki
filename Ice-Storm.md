@@ -9,6 +9,7 @@ ___
 ###Stats
 * 20 Damage per crystal
 * Damage reduces a bit per crystal if another one splits off
+
 ___
 ###Recipe
 <table>
