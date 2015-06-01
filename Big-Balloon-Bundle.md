@@ -7,6 +7,7 @@ Allows for quintuple jump.
 ___
 ###Stats
 * Quintuple jump
+* Increased jump height
 
 ___
 ###Recipe
