@@ -29,13 +29,13 @@ ___
       <table>
         <tr>
           <td align="right"><b>1</b></td>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/1e/Spell_Tome.png"></img></td>
-          <td>Spell Tome</td>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d0/Shiny_Red_Balloon.png"></img></td>
+          <td>Shiny Red Balloon</td>
         </tr>
         <tr>
           <td align="right"><b>10</b></td>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/2/25/Frost_Core.png"></img></td>
-          <td>Frost Core</td>
+          <td><img src="http://www.mediafire.com/convkey/5499/6qqlqwptc5g6vw1fg.jpg"></img></td>
+          <td>Tornado in a Bottle</td>
         </tr>
       </table>
     </td>
