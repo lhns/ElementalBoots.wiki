@@ -17,8 +17,8 @@ ___
     <td align="right">
       <p><b>5%</b></p>
     </td>
-    <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/c/cd/Acorn.png"></img></td>
-    <td>Acorn</td>
+    <td><img src="http://www.mediafire.com/convkey/e339/wriufs0xs4hjpckzg.jpg"></img></td>
+    <td>Extinguisher</td>
     <td>
       <table>
         <tr>
