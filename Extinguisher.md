@@ -29,6 +29,10 @@ ___
           <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Gold_Chest.png"></img></td>
           <td><b>Underground Chest</b></td>
         </tr>
+        <tr>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Gold_Chest.png"></img></td>
+          <td><b>Cavern Chest</b></td>
+        </tr>
       </table>
     </td>
   </tr>
