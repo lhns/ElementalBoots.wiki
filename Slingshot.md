@@ -31,3 +31,22 @@ ___
     </td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td align="right"><b>60% 10-40</b></td>
+    <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/c/cd/Acorn.png"></img></td>
+    <td>Acorn</td>
+    <td>
+      <table>
+        <tr>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/b/b3/Chest.png"></img></td>
+          <td><b>Chest</b></td>
+        </tr>
+        <tr>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Living_Wood_Chest.png"></img></td>
+          <td><b>Living Wood Chest</b></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
