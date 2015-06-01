@@ -32,6 +32,7 @@ ___
     * [__Extinguisher__](Extinguisher)
     * [__Spiky Ball Blaster__](Spiky Ball Blaster)
     * [__Ice Storm__](Ice Storm)
+    * [__Poison Bubble Wand__](Poison Bubble Wand)
 * [__Summoning Tools__](Items)
     * [__Broken Wand of the Frost Slime__](Broken Wand of the Frost Slime)
     * [__Wand of the Frost Slime__](Wand of the Frost Slime)
