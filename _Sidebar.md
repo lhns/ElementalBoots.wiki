@@ -6,6 +6,7 @@
 * [__Weapons__](Items)
     * [__Slingshot__](Slingshot)
     * [__Extinguisher__](Extinguisher)
+    * [__Spiky Ball Blaster__](Spiky Ball Blaster)
 * [__Summoning Tools__](Items)
 * [__Materials__](Items)
 
