@@ -6,6 +6,7 @@ Combine several accessories with this!​
 
 ___
 ###Stats
+* Also works as Tinkerer's Workshop
 
 ___
 ###Recipe
