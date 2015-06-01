@@ -33,7 +33,7 @@ ___
           <td>Shiny Red Balloon</td>
         </tr>
         <tr>
-          <td align="right"><b>10</b></td>
+          <td align="right"><b>1</b></td>
           <td><img src="http://www.mediafire.com/convkey/5499/6qqlqwptc5g6vw1fg.jpg"></img></td>
           <td>Tornado in a Bottle</td>
         </tr>
