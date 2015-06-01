@@ -4,10 +4,11 @@
 * [__Accessories__](Accessories)  
 * [__Weapons__](Weapons)
     * todo
-* Summoning Tools
-* Materials
+* [__Summoning Tools__](Summoning Tools)
+* [__Materials__](Materials)
 
 ###[Buffs](Buffs)
 
 ###[Tiles](Tiles)
-* [__Inventor's Workshop__](Inventor's Workshop)
+* __Crafting Tables__
+    * [__Inventor's Workshop__](Inventor's Workshop)
