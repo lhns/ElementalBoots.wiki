@@ -7,7 +7,7 @@ ___
 ###Recipe
 <table>
   <tr>
-    <td style="text-align:right"><b>1x</b></td>
+    <td style="text-align:right"><b>1</b></td>
     <td><img src="http://www.mediafire.com/convkey/3820/lciqe7ctkq4ybphzg.jpg"></img></td>
     <td>Inventor's Workshop</td>
     <td>
