@@ -6,8 +6,8 @@ Increases Jump Height and allows to double jump.
 
 ___
 ###Stats
-* increased jump height
-* double jump
+* Increased jump height
+* Double jump
 
 ___
 ###Recipe
