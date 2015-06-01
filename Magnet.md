@@ -15,8 +15,8 @@ ___
     <td align="right">
       <p><b>5%</b></p>
     </td>
-    <td><img src="http://www.mediafire.com/convkey/e339/wriufs0xs4hjpckzg.jpg"></img></td>
-    <td>Extinguisher</td>
+    <td><img src="http://www.mediafire.com/convkey/c55e/r3iwxioaxltoyzbzg.jpg"></img></td>
+    <td>Magnet</td>
     <td>
       <table>
         <tr>
