@@ -8,6 +8,6 @@ Combine several accessories with this!​
 * ![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/f/f4/Wooden_Table.png?version=9a9b8c354cad3f880fb4ccb726801a12) Wooden Table  
 * ![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/1e/Spell_Tome.png?version=a3bb4c64da8094a47436d2d5a8d33662) Spell Tome  
 | | |
-|-|-|
+|--|--|
 |a|b|
 |c|d|
