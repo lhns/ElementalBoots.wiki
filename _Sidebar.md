@@ -1,5 +1,6 @@
 ###[Home](Home)
 
+###[Terraria Forums Thread](http://forums.terraria.org/index.php?threads/elemental-boots.4021/)
 ###[Items](Items)
 * [__Accessories__](Items)
     * [__Extinguisher__](Extinguisher)
