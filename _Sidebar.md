@@ -5,6 +5,7 @@
     * [__Extinguisher__](Extinguisher)
     * [__Magnet__](Magnet)
     * [__Tornado in a Bottle__](Tornado in a Bottle)
+    * [__Band of Stamina__](Band of Stamina)
 * [__Weapons__](Items)
     * [__Slingshot__](Slingshot)
     * [__Extinguisher__](Extinguisher)
