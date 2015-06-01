@@ -1,7 +1,12 @@
 ![Slingshot](http://www.mediafire.com/convkey/94f5/y242p1l6dcqcnpszg.jpg)
 ___
 ###Description
-Combine several accessories with this!​
+Shoots acorns.
+It will shoot in the direction you are facing and has to charge up before it shoots and you can't change the direction while it is charging.
+___
+###Stats
+* 20 Damage
+* 5 Knockback
 ___
 ###Recipe
 <table>
