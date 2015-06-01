@@ -33,7 +33,8 @@ ___
 </table>
 <table>
   <tr>
-    <td align="right"><b>60% 10-40</b></td>
+    <td align="right"><b>60%
+10-40</b></td>
     <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/c/cd/Acorn.png"></img></td>
     <td>Acorn</td>
     <td>
