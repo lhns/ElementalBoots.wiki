@@ -4,7 +4,7 @@
 * [__Accessories__](Accessories)  
 * [__Weapons__](Weapons)
     * todo
-* Summoning Items
+* Summoning Tools
 * Materials
 
 ###[Buffs](Buffs)
