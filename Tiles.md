@@ -1,1 +1,1 @@
-* Inventor's Workshop
+* [Inventor's Workshop](https://github.com/LolHens/ElementalBoots/wiki/Inventor's%20Workshop)
