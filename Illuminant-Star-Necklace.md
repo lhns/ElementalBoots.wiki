@@ -2,7 +2,7 @@
 
 ___
 ###Description
-Star Veil combined with an Illuminant Pearl. The bee ability is replaced by an [Illuminant Crystal](Illuminant Crystal) projectile
+Star Veil combined with an Illuminant Pearl.
 
 ___
 ###Stats
