@@ -15,10 +15,14 @@ ___
 <table>
   <tr>
     <td align="right">
-      <p><b>5%</b></p>
+      <b>5%</b>
     </td>
-    <td><img src="http://www.mediafire.com/convkey/e339/wriufs0xs4hjpckzg.jpg"></img></td>
-    <td>Extinguisher</td>
+    <td>
+      <img src="http://www.mediafire.com/convkey/e339/wriufs0xs4hjpckzg.jpg"></img>
+    </td>
+    <td>
+      <b>Extinguisher</b>
+    </td>
     <td>
       <table>
         <tr>
