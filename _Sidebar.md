@@ -9,6 +9,7 @@
     * [__Tornado in a Balloon__](Tornado in a Balloon)
     * [__Black Horseshoe Balloon__](Black Horseshoe Balloon)
     * [__Green Horseshoe Balloon__](Green Horseshoe Balloon)
+    * [__Illuminant Heart Necklace__](Illuminant Heart Necklace)
 * [__Weapons__](Items)
     * [__Slingshot__](Slingshot)
     * [__Extinguisher__](Extinguisher)
