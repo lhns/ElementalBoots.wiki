@@ -2,12 +2,10 @@
 
 ___
 ###Description
-Shoots acorns. It will shoot in the direction you are facing and has to charge up before it shoots and you can't change the direction while it is charging.
+Shoots Spiky Balls
 
 ___
 ###Stats
-* 20 Damage
-* 5 Knockback
 
 ___
 ###Recipe
