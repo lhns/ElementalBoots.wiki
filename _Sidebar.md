@@ -10,5 +10,5 @@
 ###[Buffs](Buffs)
 
 ###[Tiles](Tiles)
-* __Crafting Tables__()
+* __Crafting Tables__(Tiles)
     * [__Inventor's Workshop__](Inventor's Workshop)
