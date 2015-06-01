@@ -5,6 +5,9 @@ ___
 Combine several accessories with this!​
 
 ___
+###Stats
+
+___
 ###Recipe
 <table>
   <tr>
