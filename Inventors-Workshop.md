@@ -6,7 +6,7 @@ ___
 ###Recipe
 <table>
   <tr>
-    <td align="right">1</td>
+    <td align="right"><b>1</b></td>
     <td><img src="http://www.mediafire.com/convkey/3820/lciqe7ctkq4ybphzg.jpg"></img></td>
     <td>Inventor's Workshop</td>
     <td>
@@ -20,7 +20,7 @@ ___
       </table>
       <table>
         <tr>
-          <td align="right">1</td>
+          <td align="right"><b>1</b></td>
           <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/17/Tinkerer%27s_Workshop.png?version=244ec300a938ebdc22b3bdddd726f0a0"></img></td>
           <td>Tinkerer's Workshop</td>
         </tr>
