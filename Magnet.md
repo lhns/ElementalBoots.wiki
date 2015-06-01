@@ -16,7 +16,7 @@ ___
       <p><b>5%</b></p>
     </td>
     <td><img src="http://www.mediafire.com/convkey/c55e/r3iwxioaxltoyzbzg.jpg"></img></td>
-    <td>Magnet</td>
+    <td><b>Magnet</b></td>
     <td>
       <table>
         <tr>
