@@ -16,8 +16,12 @@ ___
     <td align="right">
       <b>5%</b>
     </td>
-    <td><img src="http://www.mediafire.com/convkey/1854/rcw4b1jwl66mbbczg.jpg"></img></td>
-    <td><b>Spiky Ball Blaster</b></td>
+    <td>
+      <img src="http://www.mediafire.com/convkey/1854/rcw4b1jwl66mbbczg.jpg"></img>
+    </td>
+    <td>
+      <b>Spiky Ball Blaster</b>
+    </td>
     <td>
       <table>
         <tr>
