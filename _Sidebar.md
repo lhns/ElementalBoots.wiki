@@ -3,7 +3,7 @@
 ###[Items](Items)
 * [__Accessories__](Items)  
 * [__Weapons__](Items)
-    * todo
+    * [__Slingshot__](Slingshot)
 * [__Summoning Tools__](Items)
 * [__Materials__](Items)
 
