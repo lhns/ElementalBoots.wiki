@@ -4,7 +4,7 @@
 * [__Accessories__](Items)
     * [__Extinguisher__](Extinguisher)
     * [__Magnet__](Magnet)
-    * [__Tornado in a Bottle](Tornado in a Bottle)
+    * [__Tornado in a Bottle__](Tornado in a Bottle)
 * [__Weapons__](Items)
     * [__Slingshot__](Slingshot)
     * [__Extinguisher__](Extinguisher)
