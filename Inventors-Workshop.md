@@ -6,7 +6,7 @@ ___
 ###Recipe
 <table>
   <tr>
-    <td align="right"><b>1</b></td>
+    <td align="right">1</td>
     <td><img src="http://www.mediafire.com/convkey/3820/lciqe7ctkq4ybphzg.jpg"></img></td>
     <td>Inventor's Workshop</td>
     <td>
