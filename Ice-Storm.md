@@ -2,8 +2,7 @@
 
 ___
 ###Description
-* Shoots Ice Crystals that split after some time
-![](http://www.mediafire.com/convkey/3f70/myas9xxjal69x1wfg.jpg)
+* Shoots Ice Crystals that split after some time ![](http://www.mediafire.com/convkey/3f70/myas9xxjal69x1wfg.jpg)
 
 ___
 ###Stats
