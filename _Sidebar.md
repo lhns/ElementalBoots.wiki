@@ -10,6 +10,7 @@
     * [__Slingshot__](Slingshot)
     * [__Extinguisher__](Extinguisher)
     * [__Spiky Ball Blaster__](Spiky Ball Blaster)
+    * [__Ice Storm__](Ice Storm)
 * [__Summoning Tools__](Items)
 * [__Materials__](Items)
 
