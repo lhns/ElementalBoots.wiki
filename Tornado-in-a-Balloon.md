@@ -22,8 +22,8 @@ ___
     <td>
       <table>
         <tr>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/52/Bookcase.png"></img></td>
-          <td><b>Bookcase</b></td>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/17/Tinkerer%27s_Workshop.png"></img></td>
+          <td><b>Tinkerer's Workshop</b></td>
         </tr>
       </table>
       <table>
