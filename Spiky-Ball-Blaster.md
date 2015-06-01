@@ -13,40 +13,16 @@ ___
 ###Recipe
 <table>
   <tr>
-    <td align="right"><b>20%</b></td>
-    <td><img src="http://www.mediafire.com/convkey/94f5/y242p1l6dcqcnpszg.jpg"></img></td>
-    <td>Slingshot</td>
-    <td>
-      <table>
-        <tr>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/b/b3/Chest.png"></img></td>
-          <td><b>Chest</b></td>
-        </tr>
-        <tr>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Living_Wood_Chest.png"></img></td>
-          <td><b>Living Wood Chest</b></td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
-<table>
-  <tr>
     <td align="right">
-      <p><b>60%</b></p>
-      <p><b>10-40</b></p>
+      <p><b>5%</b></p>
     </td>
-    <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/c/cd/Acorn.png"></img></td>
-    <td>Acorn</td>
+    <td><img src="http://www.mediafire.com/convkey/1854/rcw4b1jwl66mbbczg.jpg"></img></td>
+    <td>Spiky Ball Blaster</td>
     <td>
       <table>
         <tr>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/b/b3/Chest.png"></img></td>
-          <td><b>Chest</b></td>
-        </tr>
-        <tr>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Living_Wood_Chest.png"></img></td>
-          <td><b>Living Wood Chest</b></td>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Gold_Chest.png"></img></td>
+          <td><b>Cavern Chest</b></td>
         </tr>
       </table>
     </td>
