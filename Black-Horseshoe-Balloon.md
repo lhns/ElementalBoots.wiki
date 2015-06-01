@@ -6,9 +6,9 @@ Increases Jump Height, allows to double jump and negates fall damage.
 
 ___
 ###Stats
-* increased jump heigt
-* double jump
-* negates fall damage
+* Increased jump heigt
+* Double jump
+* Negates fall damage
 
 ___
 ###Recipe
