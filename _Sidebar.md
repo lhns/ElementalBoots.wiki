@@ -3,7 +3,7 @@
 ###[Items](Items)
 * [__Accessories__](Accessories)  
 * [__Weapons__](Weapons)
-_* s
+    * s
 
 ###[Buffs](Buffs)
 
