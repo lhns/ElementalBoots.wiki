@@ -2,10 +2,13 @@
 
 ___
 ###Description
-Increases Jump Height and allows to double jump.
+Increases Jump Height, allows to double jump and negates fall damage.
 
 ___
 ###Stats
+* increased jump heigt
+* double jump
+* negates fall damage
 
 ___
 ###Recipe
