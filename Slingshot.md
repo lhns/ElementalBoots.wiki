@@ -2,8 +2,7 @@
 
 ___
 ###Description
-Shoots acorns.
-It will shoot in the direction you are facing and has to charge up before it shoots and you can't change the direction while it is charging.
+Shoots acorns. It will shoot in the direction you are facing and has to charge up before it shoots and you can't change the direction while it is charging.
 
 ___
 ###Stats
