@@ -19,8 +19,14 @@ ___
     <td>Slingshot</td>
     <td>
       <table>
-        <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/b/b3/Chest.png"></img></td>
-        <td><b>Chest</b></td>
+        <tr>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/b/b3/Chest.png"></img></td>
+          <td><b>Chest</b></td>
+        </tr>
+        <tr>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/d9/Living_Wood_Chest.png"></img></td>
+          <td><b>Living Wood Chest</b></td>
+        </tr>
       </table>
     </td>
   </tr>
