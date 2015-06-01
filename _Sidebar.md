@@ -1,9 +1,11 @@
 ###[Home](Home)
 
 ###[Items](Items)
-* [__Accessories__](Items)  
+* [__Accessories__](Items)
+    * [__Extinguisher__](Extinguisher)
 * [__Weapons__](Items)
     * [__Slingshot__](Slingshot)
+    * [__Extinguisher__](Extinguisher)
 * [__Summoning Tools__](Items)
 * [__Materials__](Items)
 
