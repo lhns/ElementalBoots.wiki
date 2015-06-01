@@ -9,5 +9,5 @@ Combine several accessories with this!​
 * ![](http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/1e/Spell_Tome.png?version=a3bb4c64da8094a47436d2d5a8d33662) Spell Tome  
 
 | a | b |
-|-|-|
+| --|--|
 | data   | path to data files to supply the data that will be passed into templates. |
