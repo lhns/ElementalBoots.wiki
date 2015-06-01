@@ -36,7 +36,7 @@ ___
           <td>Spell Tome</td>
         </tr>
         <tr>
-          <td align="right"><b>10</b></td>
+          <td align="right"><b>1</b></td>
           <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/2/25/Frost_Core.png"></img></td>
           <td>Frost Core</td>
         </tr>
