@@ -23,5 +23,5 @@
     * [__Inventor's Workshop__](Inventor's Workshop)
 
 ###[Buffs](Buffs)
-* [__Buffs__](Buffs)
-* [__Cooldowns__](Buffs)
+* [__Illuminant__](Illuminant)
+* [__Illuminant Crystal__](Illuminant Crystal)
