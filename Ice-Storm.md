@@ -25,30 +25,20 @@ ___
     <td>
       <table>
         <tr>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/9/91/Work_Bench.png"></img></td>
-          <td><b>Work Bench</b></td>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/5/52/Bookcase.png"></img></td>
+          <td><b>Bookcase</b></td>
         </tr>
       </table>
       <table>
         <tr>
           <td align="right"><b>1</b></td>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/17/Tinkerer%27s_Workshop.png"></img></td>
-          <td>Tinkerer's Workshop</td>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/1e/Spell_Tome.png"></img></td>
+          <td>Spell Tome</td>
         </tr>
         <tr>
           <td align="right"><b>10</b></td>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/d/df/Wood.png"></img></td>
-          <td>Wood</td>
-        </tr>
-        <tr>
-          <td align="right"><b>1</b></td>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/f/f4/Wooden_Table.png"></img></td>
-          <td>Wooden Table</td>
-        </tr>
-        <tr>
-          <td align="right"><b>1</b></td>
-          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/1/1e/Spell_Tome.png"></img></td>
-          <td>Spell Tome</td>
+          <td><img src="http://hydra-media.cursecdn.com/terraria.gamepedia.com/2/25/Frost_Core.png"></img></td>
+          <td>Frost Core</td>
         </tr>
       </table>
     </td>
