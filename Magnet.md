@@ -7,6 +7,7 @@ Attracts nearby items
 ___
 ###Stats
 * ~ +13 Blocks
+
 ___
 ###Recipe
 <table>
