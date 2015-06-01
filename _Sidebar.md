@@ -7,8 +7,8 @@
 * [__Summoning Tools__](Summoning Tools)
 * [__Materials__](Materials)
 
-###[Buffs](Buffs)
-
 ###[Tiles](Tiles)
 * [__Crafting Tables__](Tiles)
     * [__Inventor's Workshop__](Inventor's Workshop)
+
+###[Buffs](Buffs)
