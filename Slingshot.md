@@ -7,6 +7,7 @@ ___
 ###Stats
 * 20 Damage
 * 5 Knockback
+
 ___
 ###Recipe
 <table>
